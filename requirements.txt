@@ -1,0 +1,8 @@
+torch
+torchaudio
+soundfile
+jiwer
+tensorboard
+pyyaml
+tqdm
+numpy
